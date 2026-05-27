@@ -1,6 +1,6 @@
 # Tim's Calculator
 
-A simple comand-line calculator written in Python.
+A simple command-line calculator written in Python.
 
 ## Features
 
